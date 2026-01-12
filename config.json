@@ -1,0 +1,40 @@
+{
+  "hotkey": {
+    "modifiers": "ctrl+alt",
+    "key": "V"
+  },
+  "pandoc": {
+    "executable": "pandoc",
+    "args": [
+      "-f",
+      "gfm",
+      "--wrap=none"
+    ],
+    "extraArgs": [],
+    "timeout": 60
+  },
+  "word": {
+    "maxRetries": 3,
+    "retryDelay": 0.5
+  },
+  "tempFiles": {
+    "keepTempFiles": false,
+    "tempFileDir": null
+  },
+  "debug": {
+    "enabled": false,
+    "level": "INFO",
+    "logFile": "mk2doc_debug.log",
+    "consoleOutput": true,
+    "jsonOutput": false,
+    "keepTempFiles": false,
+    "tempFileDir": null,
+    "logPandocOutput": true,
+    "logWordComCalls": true,
+    "performanceTracking": true,
+    "maxLogSize": "10MB",
+    "maxLogFiles": 5,
+    "colorOutput": true,
+    "timestampFormat": "%Y-%m-%d %H:%M:%S.%f"
+  }
+}

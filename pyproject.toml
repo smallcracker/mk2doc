@@ -1,0 +1,20 @@
+[project]
+name = "mk2doc"
+version = "0.1.0"
+description = "Markdown 剪贴板 → Pandoc(DOCX/OMML) → 插入 Word 光标处 (快捷键触发)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pywin32>=308",
+    "psutil>=5.9",
+]
+
+[project.scripts]
+mk2doc = "mk2doc.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []

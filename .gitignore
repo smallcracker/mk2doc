@@ -1,0 +1,83 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyd
+*.so
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+.uv/
+
+# uv package manager
+uv.lock
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Project-specific: Logs
+*.log
+mk2doc_debug.log
+logs/
+
+# Project-specific: Debug and temp files
+mk2doc_debug/
+*.tmp
+*.temp
+temp/
+
+# Project-specific: Crash reports
+.mk2doc/crashes/
+.crash_reports/
+
+# Project-specific: User configuration (if needed)
+# config.json.local
+
+# Project-specific: Test scripts
+test_*.py
+*_test.py
+
+# Project-specific: Old/unused files
+main.py
+old/
+backup/
+
+# Claude Code temporary files
+tmpclaude-*/
+.claude/
+
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Documentation builds
+docs/_build/
+site/
