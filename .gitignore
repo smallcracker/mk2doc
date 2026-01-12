@@ -58,7 +58,7 @@ old/
 backup/
 
 # Claude Code temporary files
-tmpclaude-*/
+tmpclaude-*
 .claude/
 
 # OS-specific
